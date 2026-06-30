@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.pyc
+models/*.joblib
+data/*.csv
+!data/.gitkeep
+!models/.gitkeep
