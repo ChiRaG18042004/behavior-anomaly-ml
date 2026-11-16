@@ -1,0 +1,14 @@
+{
+  "model_variant": "enriched_random_forest",
+  "split_date": "2010-12-03T07:51:00",
+  "train_rows": 328881,
+  "test_rows": 141710,
+  "train_malicious": 78,
+  "test_malicious": 21,
+  "predicted_alerts": 226,
+  "precision": 0.08849557522123894,
+  "recall": 0.9523809523809523,
+  "f1": 0.16194331983805668,
+  "roc_auc": 0.9994950375890322,
+  "pr_auc": 0.5836484795009551
+}

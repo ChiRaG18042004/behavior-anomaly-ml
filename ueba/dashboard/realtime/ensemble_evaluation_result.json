@@ -1,0 +1,21 @@
+{
+  "events_evaluated": 17,
+  "total_anomalies": 3,
+  "if_only": {
+    "precision": 1.0,
+    "recall": 0.667
+  },
+  "ensemble": {
+    "precision": 1.0,
+    "recall": 0.667
+  },
+  "recorded_single_detector_baseline": {
+    "precision": 0.372,
+    "recall": 0.889
+  },
+  "lof_overruled_if_alerts": {
+    "total": 0,
+    "were_false_positives": 0,
+    "were_true_positives": 0
+  }
+}

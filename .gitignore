@@ -7,3 +7,10 @@ models/*.joblib
 data/*.csv
 !data/.gitkeep
 !models/.gitkeep
+
+# UEBA data and models (regenerate locally)
+ueba/**/*.db
+ueba/**/*.joblib
+ueba/**/*_data.csv
+.env
+*backup*.ipynb
